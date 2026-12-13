@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="n1"/>
+        <attribute name="authors" value="RZ"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 02:14:51 "/>
+        <attribute name="created" value="Ulo7REVTS1RPUC1CVUJCNERKOzIwMjYtMTItMTQ7IjAxOjQ1OjQ5ICI7MjQyOA=="/>
+        <attribute name="edited" value="Ulo7REVTS1RPUC1CVUJCNERKOzIwMjYtMTItMTQ7IjAyOjE0OjUxICI7MTsyNTI2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="move1" type="Integer" array="False" size=""/>
+            <declare name="move2" type="Integer" array="False" size=""/>
+            <input variable="move1"/>
+            <input variable="move2"/>
+            <if expression="move1 == move2">
+                <then>
+                    <output expression="&quot;&#1088;&#1072;&#1091;&#1085;&#1076;1: &#1085;&#1080;&#1095;&#1100;&#1103;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="(move1 == 1and move2 == 2) or (move1 == 2 and move2 == 3) or (move1 == 3 and move2 == 1)">
+                        <then>
+                            <output expression="&quot;&#1088;&#1072;&#1091;&#1085;&#1076;1: &#1087;&#1086;&#1073;&#1077;&#1078;&#1076;&#1072;&#1077;&#1090; &#1048;&#1075;&#1088;&#1086;&#1082;1&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076;1: &#1087;&#1086;&#1073;&#1077;&#1078;&#1076;&#1072;&#1077;&#1090; &#1048;&#1075;&#1088;&#1086;&#1082;2&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
