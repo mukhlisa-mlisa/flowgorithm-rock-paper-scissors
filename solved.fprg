@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="n1"/>
+        <attribute name="authors" value="RZ"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 03:30:53 "/>
+        <attribute name="created" value="Ulo7REVTS1RPUC1CVUJCNERKOzIwMjYtMTItMTQ7IjAxOjQ1OjQ5ICI7MjQyOA=="/>
+        <attribute name="edited" value="Ulo7REVTS1RPUC1CVUJCNERKOzIwMjYtMTItMTQ7IjAzOjExOjQ0ICI7MzsyNTI4"/>
+        <attribute name="edited" value="UmFobW9ub3ZhLU11eGxpc2E7UEMtMDc7MjAyNi0xMi0xNjsiMDM6MzA6NTMgIjsyOzMzMTY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="rounds" type="Integer" array="False" size=""/>
+            <assign variable="rounds" expression="0"/>
+            <declare name="wins1" type="Integer" array="False" size=""/>
+            <declare name="wins2" type="Integer" array="False" size=""/>
+            <assign variable="wins1" expression="0"/>
+            <assign variable="wins2" expression="0"/>
+            <while expression="wins1 &lt; 3 and wins2 &lt; 3">
+                <assign variable="rounds" expression="rounds + 1"/>
+                <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076;: &quot; &amp; rounds" newline="True"/>
+                <declare name="move1" type="Integer" array="False" size=""/>
+                <declare name="move2" type="Integer" array="False" size=""/>
+                <input variable="move1"/>
+                <while expression="move1 &lt; 1 or move1 &gt; 3">
+                    <output expression="&quot;&#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; 1,2 &#1080;&#1083;&#1080; 3&quot;" newline="True"/>
+                    <input variable="move1"/>
+                </while>
+                <input variable="move2"/>
+                <while expression="move2 &lt; 1 or move2 &gt; 3">
+                    <output expression="&quot;&#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; 1,2 &#1080;&#1083;&#1080; 3&quot;" newline="True"/>
+                    <input variable="move2"/>
+                </while>
+                <if expression="move1 == move2">
+                    <then>
+                        <output expression="&quot;&#1085;&#1080;&#1095;&#1100;&#1103;&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="(move1 == 1and move2 == 2) or (move1 == 2 and move2 == 3) or (move1 == 3 and move2 == 1)">
+                            <then>
+                                <output expression="&quot;&#1087;&#1086;&#1073;&#1077;&#1078;&#1076;&#1072;&#1077;&#1090; &#1048;&#1075;&#1088;&#1086;&#1082;1&quot;" newline="True"/>
+                                <assign variable="wins1" expression="wins1 + 1"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;&#1087;&#1086;&#1073;&#1077;&#1078;&#1076;&#1072;&#1077;&#1090; &#1048;&#1075;&#1088;&#1086;&#1082;2&quot;" newline="True"/>
+                                <assign variable="wins2" expression="wins2 + 1"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+            <if expression="wins1 == 3">
+                <then>
+                    <output expression="&quot;&#1055;&#1086;&#1073;&#1077;&#1076;&#1080;&#1083; &#1048;&#1075;&#1088;&#1086;&#1082; 1 &#1089;&#1086; &#1089;&#1095;&#1105;&#1090;&#1086;&#1084; &quot; &amp; wins1 &amp; &quot;:&quot; &amp; wins2" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;&#1055;&#1086;&#1073;&#1077;&#1076;&#1080;&#1083; &#1048;&#1075;&#1088;&#1086;&#1082; 2 &#1089;&#1086; &#1089;&#1095;&#1105;&#1090;&#1086;&#1084; &quot; &amp; wins1 &amp; &quot;:&quot; &amp; wins2" newline="True"/>
+                </else>
+            </if>
+            <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076;&#1086;&#1074;: &quot; &amp; rounds" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
